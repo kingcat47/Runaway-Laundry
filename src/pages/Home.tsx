@@ -1,3 +1,5 @@
+import FallPrototype from "@/components/only-page/fall-prototype";
+
 export default function Home() {
-  return <div>Home</div>;
-};
+  return <FallPrototype />;
+}

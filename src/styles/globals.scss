@@ -1,25 +1,20 @@
 @import url("https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard-dynamic-subset.min.css");
 
-body, html {
-    margin: 0;
-    padding: 0;
+:root {
+    font: 16px/1.5 Pretendard, system-ui, sans-serif;
+    color: $color-text;
+    background: $color-surface-subtle;
+    font-synthesis: none;
 }
 
-* {
+*, *::before, *::after {
     box-sizing: border-box;
-    font-family: "Pretendard", sans-serif;
 }
 
-h1, h2, h3, h4, h5, h6, p {
+body, h1, p {
     margin: 0;
 }
 
-// 스크롤바 숨기기
-::-webkit-scrollbar {
-    display: none;
-}
-
-* {
-    -ms-overflow-style: none;  /* IE and Edge */
-    scrollbar-width: none;  /* Firefox */
+button {
+    font: inherit;
 }

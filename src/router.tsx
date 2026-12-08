@@ -1,19 +1,13 @@
 import { createBrowserRouter } from "react-router-dom";
 
-import { Home, LoginPage } from "@/pages";
 import { RootLayout } from "@/components/layout";
+import { Home } from "@/pages";
 
-const Router = createBrowserRouter([
+const router = createBrowserRouter([
   {
     element: <RootLayout />,
-    children: [
-      { path: "/", element: <Home /> },
-    ],
-  },
-  {
-    path: "/auth/login",
-    element: <LoginPage />,
+    children: [{ path: "/", element: <Home /> }],
   },
 ]);
 
-export default Router;
+export default router;

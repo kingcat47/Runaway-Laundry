@@ -1,38 +1,23 @@
-# React Template
+# Runaway Laundry
 
-백엔드 개발자가 협업 전 프론트엔드 구조에 익숙해질 수 있도록 만든 템플릿.
+우산으로 낙하 속도를 조절하는 2D 웹게임 프로토타입.
 
-프론트엔드에 익숙하지 않다면 [GUIDE_FOR_BACKEND.md](./GUIDE_FOR_BACKEND.md)를 참고하세요.
-
-## 사용 방법
-
-```bash
-npx create-oj-react my-project
-cd my-project
+```sh
+npm ci
 npm run dev
 ```
 
-## 기술 스택
+`시작` 버튼으로 출발한다. `←`와 `→`로 이동하고, `Space`를 누르는 동안 우산을 편다. `R`로 처음 위치에서 다시 시작한다.
 
-- Vite 7 + React 19 + TypeScript
-- SCSS Modules
-- react-router-dom v7
-- lucide-react
-- Pretendard
+## 폴더 구조
 
-## 프로젝트 구조
-
-```
-src/
-  components/
-    ui/          # 재사용 가능한 UI 컴포넌트 (Button, Input 등)
-    layout/      # 페이지 레이아웃
-    only-page/   # 특정 페이지에서만 쓰는 컴포넌트
-  pages/         # 페이지 컴포넌트
-  hooks/         # 커스텀 훅
-  styles/        # 전역 스타일, 디자인 토큰
-  types/         # 타입 정의
-  utils/         # 유틸리티 함수
-  router.tsx     # 라우트 정의
-  main.tsx       # 앱 진입점
-```
+| 경로 | 역할 |
+| --- | --- |
+| `src/router.tsx`, `src/pages/` | URL과 화면 연결 |
+| `src/components/layout/` | 공통 레이아웃 |
+| `src/components/ui/` | 템플릿의 재사용 UI |
+| `src/components/only-page/fall-prototype/` | 낙하 테스트 화면과 SCSS Module |
+| `src/hooks/useFallPrototype.ts` | 키보드 입력과 프레임 갱신 |
+| `src/utils/fallPhysics.ts` | 이동, 우산 감속, 화면 경계와 착지 계산 |
+| `src/types/fallPrototype.ts` | 플레이어 상태 타입 |
+| `src/styles/` | 전역 스타일과 SCSS 변수 |
